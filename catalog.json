@@ -1,0 +1,93 @@
+{
+  "Revision": 1,
+  "Game": "1.0.8",
+  "Toc": "F9F9B3B6C575A70C9A237032734FAE428942DA78B67668CBB340FD893DA90B80",
+  "Mods": [
+    {
+      "Id": "FangtangMeteorArtifact",
+      "Name": "数字化存储",
+      "Note": "将原石存入磁盘，跨仓库连接设备，批量筛选和取出。",
+      "Version": "0.16.2",
+      "Base": true,
+      "Packs": [
+        "FangtangMeteorArtifact_P",
+        "FangtangMeteorCollection_P",
+        "FangtangMeteorCube_P",
+        "FangtangMeteorQuest_P",
+        "FangtangMeteorSkin_P",
+        "FangtangMeteorTuning_P"
+      ],
+      "Hash": "142c742516c780589e1a06e26b2be3323d81b4167a3c7df92718a98d50ea02b2",
+      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-01/FangtangMeteorArtifact-0.16.2.zip"
+    },
+    {
+      "Id": "FangtangRecrystallizer",
+      "Name": "晶胚重塑炉",
+      "Note": "把同种小原石重塑成完整晶胚，支持四种工艺。",
+      "Version": "1.2.2",
+      "Base": true,
+      "Packs": [
+        "FangtangRecrystallizer_P"
+      ],
+      "Hash": "f7a9e314c5559f63b04ab1f82d7c149d6c8bc7b70fb12eccd20d07994e6277f8",
+      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-01/FangtangRecrystallizer-1.2.2.zip"
+    },
+    {
+      "Id": "FangtangExchange",
+      "Name": "法顿霍姆交易所",
+      "Note": "购入交易指南后按 F4，交易股票和商品期货。",
+      "Version": "1.1.1",
+      "Base": true,
+      "Packs": [],
+      "Hash": "de51da518e6bcb6404465c3ca0616a59e396b5f59126106c28fd3bbd8c1d480b",
+      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-01/FangtangExchange-1.1.1.zip"
+    },
+    {
+      "Id": "FangtangCatalysis",
+      "Name": "轻量优化",
+      "Note": "催化选矿、辐光升阶、刻面预览和睡眠优化。",
+      "Version": "0.7.3",
+      "Base": true,
+      "Packs": [],
+      "Hash": "8659c43b18a17c5b5b57c03eaa0093d5c027e318b5cb633fad4fe39e74d0c7c3",
+      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-01/FangtangCatalysis-0.7.3.zip"
+    },
+    {
+      "Id": "FangtangLathe",
+      "Name": "3D 宝石车床",
+      "Note": "在刻面台实时旋转、切削和抛光宝石。",
+      "Version": "0.2.5",
+      "Base": true,
+      "Packs": [
+        "AbyssalLatheMod_P"
+      ],
+      "Hash": "f8cb2c356d09f2d99df9619b2a08240d8e13e64c875d0cae560193c0a5cfc6cd",
+      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-01/FangtangLathe-0.2.5.zip"
+    },
+    {
+      "Id": "FangtangRepairView",
+      "Name": "放大镜修补辅助",
+      "Note": "在放大镜下查看原石破损程度，辅助精细修补。",
+      "Version": "0.3.1",
+      "Base": true,
+      "Packs": [
+        "FangtangRepairView_P",
+        "FangtangRepairView_GPU_P"
+      ],
+      "Hash": "6d2734ea5e18b64262bed0f620fdc3114636b6b8c6dec0291efc5300d490c91d",
+      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-01/FangtangRepairView-0.3.1.zip"
+    },
+    {
+      "Id": "FangtangMaodieCat",
+      "Name": "耄耋猫叫替换",
+      "Note": "替换工坊小猫的九段叫声和呼噜声。",
+      "Version": "1.0.1",
+      "Base": false,
+      "Packs": [
+        "FangtangMaodieCat_P"
+      ],
+      "Hash": "59999f6db29f6aefd4f8ad46c9ebc0f4f4f2d61c9ba62ad9c5f65295639bd296",
+      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-01/FangtangMaodieCat-1.0.1.zip"
+    }
+  ]
+}
