@@ -1,5 +1,5 @@
 {
-  "Revision": 2,
+  "Revision": 3,
   "Game": "1.0.8",
   "Toc": "F9F9B3B6C575A70C9A237032734FAE428942DA78B67668CBB340FD893DA90B80",
   "Mods": [
@@ -21,7 +21,7 @@
       "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-01/FangtangMeteorArtifact-0.16.2.zip",
       "Description": "用陨石造物雕刻控制器、驱动器和输入输出终端。每台驱动器按品质容纳 32 到 256 块矿石。输出终端支持组合筛选和批量取回，超立方体可以把不同仓库页连到同一频道。",
       "Usage": "接到「天外来物」后，去阳台按 G 拾取原料。在仓库选中它，打开「技术档案」查看雕刻图。钻石执照水晶商人的星腔水晶里也可能藏有原料。",
-      "Tip": "首次生成补丁需要本机可用的 Oodle 解压库。停用或卸载前请取空磁盘并备份存档。"
+      "Tip": "工坊 v0.1.2 起可直接从本机游戏文件生成补丁，无需另装解压库。停用或卸载前请取空磁盘并备份存档。"
     },
     {
       "Id": "FangtangRecrystallizer",
