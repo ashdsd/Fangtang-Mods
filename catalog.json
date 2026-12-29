@@ -1,5 +1,5 @@
 {
-  "Revision": 3,
+  "Revision": 4,
   "Game": "1.0.8",
   "Toc": "F9F9B3B6C575A70C9A237032734FAE428942DA78B67668CBB340FD893DA90B80",
   "Mods": [
@@ -7,7 +7,7 @@
       "Id": "FangtangMeteorArtifact",
       "Name": "数字化存储",
       "Note": "把大小不同的矿石存进磁盘，每块只占一格。",
-      "Version": "0.16.2",
+      "Version": "0.16.3",
       "Base": true,
       "Packs": [
         "FangtangMeteorArtifact_P",
@@ -17,8 +17,8 @@
         "FangtangMeteorSkin_P",
         "FangtangMeteorTuning_P"
       ],
-      "Hash": "142c742516c780589e1a06e26b2be3323d81b4167a3c7df92718a98d50ea02b2",
-      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-01/FangtangMeteorArtifact-0.16.2.zip",
+      "Hash": "b126fedb6ffa958315088f3e6156d676fe1fb6def3209beef419b59609d31dcb",
+      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-02/FangtangMeteorArtifact-0.16.3.zip",
       "Description": "用陨石造物雕刻控制器、驱动器和输入输出终端。每台驱动器按品质容纳 32 到 256 块矿石。输出终端支持组合筛选和批量取回，超立方体可以把不同仓库页连到同一频道。",
       "Usage": "接到「天外来物」后，去阳台按 G 拾取原料。在仓库选中它，打开「技术档案」查看雕刻图。钻石执照水晶商人的星腔水晶里也可能藏有原料。",
       "Tip": "工坊 v0.1.2 起可直接从本机游戏文件生成补丁，无需另装解压库。停用或卸载前请取空磁盘并备份存档。"
@@ -27,13 +27,13 @@
       "Id": "FangtangRecrystallizer",
       "Name": "晶胚重塑炉",
       "Note": "将同种小原石重塑成大块晶胚，自选成品形状。",
-      "Version": "1.2.2",
+      "Version": "1.2.3",
       "Base": true,
       "Packs": [
         "FangtangRecrystallizer_P"
       ],
-      "Hash": "f7a9e314c5559f63b04ab1f82d7c149d6c8bc7b70fb12eccd20d07994e6277f8",
-      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-01/FangtangRecrystallizer-1.2.2.zip",
+      "Hash": "8609ba7974ea4b7657490f5d81d38c488bc64f89a882c1a44be3280185c765c2",
+      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-02/FangtangRecrystallizer-1.2.3.zip",
       "Description": "投入 1 到 5 块同种原石，从水热、助熔剂、焰熔和高温高压四种工艺中选择。材料不足时可用余料补齐，跨天加工后可获得最高 300 g 的晶胚。",
       "Usage": "在工坊内对准炉体单击左键或按 E，也可按 F2 打开面板。选定原料和工艺后，核对材料、费用和预计产出再开炉。",
       "Tip": "停用前请先领取已完成的晶胚，并备份加工进度。"
@@ -42,11 +42,11 @@
       "Id": "FangtangExchange",
       "Name": "法顿霍姆交易所",
       "Note": "买卖股票、交易商品期货，用仓库里的原料交割。",
-      "Version": "1.1.1",
+      "Version": "1.1.2",
       "Base": true,
       "Packs": [],
-      "Hash": "de51da518e6bcb6404465c3ca0616a59e396b5f59126106c28fd3bbd8c1d480b",
-      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-01/FangtangExchange-1.1.1.zip",
+      "Hash": "a27061e89f0bfef3041153a6dda1f63dabde4a050ff7635aaa92fd2b6cc12e21",
+      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-02/FangtangExchange-1.1.2.zip",
       "Description": "交易所提供 7 只概念股、综合指数和 4 种商品期货。通过行情图观察价格变化，按三阶段新手引导逐步解锁交易功能。",
       "Usage": "在「卖书的放贷人」处花 1,500 千年币购入《股票，简单！》，回到工坊按 F4 打开交易所。",
       "Tip": "恢复存档时请同时恢复对应的交易所数据，以免持仓与余额错位。"
@@ -55,11 +55,11 @@
       "Id": "FangtangCatalysis",
       "Name": "轻量优化",
       "Note": "辅助催化选矿，预览辐光升阶与活化刻面的影响。",
-      "Version": "0.7.3",
+      "Version": "0.7.4",
       "Base": true,
       "Packs": [],
-      "Hash": "8659c43b18a17c5b5b57c03eaa0093d5c027e318b5cb633fad4fe39e74d0c7c3",
-      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-01/FangtangCatalysis-0.7.3.zip",
+      "Hash": "a2abc18f5ee2ea196e949c0c87124e70c726f4c0c02b4a62af3092e55a9f3503",
+      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-02/FangtangCatalysis-0.7.4.zip",
       "Description": "催化时可预测结果、调整倍率并自动挑选原石。另有辐光升阶、活化刻面负面效果预览和提前睡觉等选项，可按需开关。",
       "Usage": "在模组设置中选择想用的功能。启用提前睡觉后，即使白天或有客人也能休息，记得先关好阳台门。",
       "Tip": "数字仓联动为可选功能。安装兼容版数字化存储后，自动选矿还能读取在线网络里的矿石。"
