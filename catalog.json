@@ -1,5 +1,5 @@
 {
-  "Revision": 4,
+  "Revision": 5,
   "Game": "1.0.8",
   "Toc": "F9F9B3B6C575A70C9A237032734FAE428942DA78B67668CBB340FD893DA90B80",
   "Mods": [
@@ -27,13 +27,13 @@
       "Id": "FangtangRecrystallizer",
       "Name": "晶胚重塑炉",
       "Note": "将同种小原石重塑成大块晶胚，自选成品形状。",
-      "Version": "1.2.3",
+      "Version": "1.2.4",
       "Base": true,
       "Packs": [
         "FangtangRecrystallizer_P"
       ],
-      "Hash": "8609ba7974ea4b7657490f5d81d38c488bc64f89a882c1a44be3280185c765c2",
-      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-02/FangtangRecrystallizer-1.2.3.zip",
+      "Hash": "3f05b655687b2d6095fe6fe0dac8c0af8cc69b5ff20f1c2e563ec42e4c1ab319",
+      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-03/FangtangRecrystallizer-1.2.4.zip",
       "Description": "投入 1 到 5 块同种原石，从水热、助熔剂、焰熔和高温高压四种工艺中选择。材料不足时可用余料补齐，跨天加工后可获得最高 300 g 的晶胚。",
       "Usage": "在工坊内对准炉体单击左键或按 E，也可按 F2 打开面板。选定原料和工艺后，核对材料、费用和预计产出再开炉。",
       "Tip": "停用前请先领取已完成的晶胚，并备份加工进度。"
