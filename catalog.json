@@ -1,8 +1,21 @@
 {
-  "Revision": 5,
+  "Revision": 6,
   "Game": "1.0.8",
   "Toc": "F9F9B3B6C575A70C9A237032734FAE428942DA78B67668CBB340FD893DA90B80",
   "Mods": [
+    {
+      "Id": "FangtangModConfig",
+      "Name": "模组配置中心",
+      "Note": "在标题页统一管理各模组开关，支持其他模组接入。",
+      "Version": "1.0.0",
+      "Base": true,
+      "Packs": [],
+      "Hash": "65aeb929ca02e6ec237e8aa663049551793869b88ab7c1a507e1e630ef817539",
+      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-04/FangtangModConfig-1.0.0.zip",
+      "Description": "面向社区的标题页通用模组配置基础设施（纯 Lua、MIT 协议）。在主菜单添加「模组配置」入口与居中双栏滚动设置面板，提供公共 API BaseMod.ModConfig，供方糖系列及其他 BaseMod 作者统一注册开关、选项、数值与操作按钮。",
+      "Usage": "安装并启用后启动游戏，在标题页主菜单点击「模组配置」即可调整已接入模组的设置，多数开关即时生效。未安装本模组时，已接入的旧模组仍会保留原有边角小窗。",
+      "Tip": "目前仅在标题页提供入口，点击右上角「关闭」退出面板，暗色背景会拦截外部误触。如需为自己的模组接入，请查看压缩包根目录 README.md。"
+    },
     {
       "Id": "FangtangMeteorArtifact",
       "Name": "数字化存储",
@@ -27,13 +40,13 @@
       "Id": "FangtangRecrystallizer",
       "Name": "晶胚重塑炉",
       "Note": "将同种小原石重塑成大块晶胚，自选成品形状。",
-      "Version": "1.2.4",
+      "Version": "1.2.5",
       "Base": true,
       "Packs": [
         "FangtangRecrystallizer_P"
       ],
-      "Hash": "3f05b655687b2d6095fe6fe0dac8c0af8cc69b5ff20f1c2e563ec42e4c1ab319",
-      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-03/FangtangRecrystallizer-1.2.4.zip",
+      "Hash": "edcfdf2f6a8a37348d8cef0bccc4e5b870112c0ea3093cdca59af8085cb963a4",
+      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-04/FangtangRecrystallizer-1.2.5.zip",
       "Description": "投入 1 到 5 块同种原石，从水热、助熔剂、焰熔和高温高压四种工艺中选择。材料不足时可用余料补齐，跨天加工后可获得最高 300 g 的晶胚。",
       "Usage": "在工坊内对准炉体单击左键或按 E，也可按 F2 打开面板。选定原料和工艺后，核对材料、费用和预计产出再开炉。",
       "Tip": "停用前请先领取已完成的晶胚，并备份加工进度。"
@@ -42,11 +55,11 @@
       "Id": "FangtangExchange",
       "Name": "法顿霍姆交易所",
       "Note": "买卖股票、交易商品期货，用仓库里的原料交割。",
-      "Version": "1.1.2",
+      "Version": "1.1.3",
       "Base": true,
       "Packs": [],
-      "Hash": "a27061e89f0bfef3041153a6dda1f63dabde4a050ff7635aaa92fd2b6cc12e21",
-      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-02/FangtangExchange-1.1.2.zip",
+      "Hash": "2e0f24a81e115a4b42673edb7c006e2343b01993a2bbaea2239abe3ca6b98e7c",
+      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-04/FangtangExchange-1.1.3.zip",
       "Description": "交易所提供 7 只概念股、综合指数和 4 种商品期货。通过行情图观察价格变化，按三阶段新手引导逐步解锁交易功能。",
       "Usage": "在「卖书的放贷人」处花 1,500 千年币购入《股票，简单！》，回到工坊按 F4 打开交易所。",
       "Tip": "恢复存档时请同时恢复对应的交易所数据，以免持仓与余额错位。"
@@ -55,11 +68,11 @@
       "Id": "FangtangCatalysis",
       "Name": "轻量优化",
       "Note": "辅助催化选矿，预览辐光升阶与活化刻面的影响。",
-      "Version": "0.7.4",
+      "Version": "0.7.5",
       "Base": true,
       "Packs": [],
-      "Hash": "a2abc18f5ee2ea196e949c0c87124e70c726f4c0c02b4a62af3092e55a9f3503",
-      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-02/FangtangCatalysis-0.7.4.zip",
+      "Hash": "b9c61273d6be75529ca71b1801a169410f5916a16d7ca905d1e5e489c741c6ad",
+      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-04/FangtangCatalysis-0.7.5.zip",
       "Description": "催化时可预测结果、调整倍率并自动挑选原石。另有辐光升阶、活化刻面负面效果预览和提前睡觉等选项，可按需开关。",
       "Usage": "在模组设置中选择想用的功能。启用提前睡觉后，即使白天或有客人也能休息，记得先关好阳台门。",
       "Tip": "数字仓联动为可选功能。安装兼容版数字化存储后，自动选矿还能读取在线网络里的矿石。"
@@ -68,13 +81,13 @@
       "Id": "FangtangLathe",
       "Name": "3D 宝石车床",
       "Note": "在刻面台实时控制刀具，亲手车出宝石的轮廓。",
-      "Version": "0.2.5",
+      "Version": "0.2.6",
       "Base": true,
       "Packs": [
         "AbyssalLatheMod_P"
       ],
-      "Hash": "f8cb2c356d09f2d99df9619b2a08240d8e13e64c875d0cae560193c0a5cfc6cd",
-      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-01/FangtangLathe-0.2.5.zip",
+      "Hash": "ff56e0b3b2da55f2f0a02c127b4524bcc200b8977889097e6a6af9e5dd1dc390",
+      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-04/FangtangLathe-0.2.6.zip",
       "Description": "可以从宝珠、蛋面和水滴形开始练习，也可以自由加工。观察旋转中的胚料，逐步调整曲线，再抛光完成作品。",
       "Usage": "在刻面台选中原石，点击「开启车床」。先确定外形，留意加工时的保留率和表面光洁度。",
       "Tip": ""
@@ -83,14 +96,14 @@
       "Id": "FangtangRepairView",
       "Name": "放大镜修补辅助",
       "Note": "用放大镜查看原石哪里受损，判断哪些位置值得修补。",
-      "Version": "0.3.1",
+      "Version": "0.3.2",
       "Base": true,
       "Packs": [
         "FangtangRepairView_P",
         "FangtangRepairView_GPU_P"
       ],
-      "Hash": "6d2734ea5e18b64262bed0f620fdc3114636b6b8c6dec0291efc5300d490c91d",
-      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-01/FangtangRepairView-0.3.1.zip",
+      "Hash": "b0ac598b8baf1069ec4adee7adaf94cc5b964d803206bd0c4c3a09a2b18b3ec7",
+      "Url": "https://github.com/ashdsd/Fangtang-Mods/releases/download/g1.0.8-04/FangtangRepairView-0.3.2.zip",
       "Description": "减弱放大镜滤镜和高亮干扰，按修补脂的生效门槛显示破损区域。默认使用 GPU 着色，随加工过程实时更新。",
       "Usage": "在加工台打开头戴式放大镜，观察原石表面的破损提示。若显卡显示异常，可在模组设置中切换到 CPU 网格兼容模式。",
       "Tip": ""
